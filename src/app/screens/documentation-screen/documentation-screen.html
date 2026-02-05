@@ -1,0 +1,21 @@
+<div class="documentation-screen">
+	<h2>Documentación</h2>
+
+	<p class="doc-link">Visita la documentación oficial de Angular: <a href="https://angular.io" target="_blank" rel="noopener">angular.io</a></p>
+
+	<section class="carousel" (mouseenter)="stopAuto()" (mouseleave)="startAuto()">
+		<div class="slides">
+			<div class="slide" *ngFor="let s of slides; let i = index" [class.active]="i === current">
+				<img [src]="s.img" [alt]="s.title" />
+				<div class="caption">{{ s.title }}</div>
+			</div>
+		</div>
+
+		<button class="control prev" (click)="prev()" aria-label="Anterior">❮</button>
+		<button class="control next" (click)="next()" aria-label="Siguiente">❯</button>
+
+		<div class="indicators">
+			<button *ngFor="let s of slides; let i = index" (click)="goTo(i)" [class.active]="i === current" aria-label="Ir a {{s.title}}">●</button>
+		</div>
+	</section>
+</div>

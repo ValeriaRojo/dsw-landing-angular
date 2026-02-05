@@ -1,0 +1,68 @@
+.navbar {
+  margin-bottom: 20px;
+
+  .navbar-brand {
+    font-size: 1.3rem;
+    color: #0d6efd !important;
+
+    i {
+      margin-right: 0.5rem;
+    }
+  }
+
+  .nav-link {
+    margin-left: 1rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+
+    &:hover {
+      color: #0d6efd !important;
+    }
+  }
+}
+
+.bg-gradient {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+
+  h1 {
+    color: white;
+  }
+
+  .lead {
+    color: rgba(255, 255, 255, 0.9) !important;
+  }
+}
+
+.hover-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+  }
+
+  i {
+    color: #0d6efd;
+  }
+
+  .card-title {
+    color: #212529;
+    margin-bottom: 0.5rem;
+  }
+
+  .card-text {
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+
+  .btn {
+    transition: all 0.3s ease;
+
+    &:hover {
+      background-color: #0d6efd;
+      color: white;
+    }
+  }
+}

@@ -1,0 +1,105 @@
+<div class="container py-5">
+  <div class="row justify-content-center">
+    <div class="col-lg-6 col-md-8 col-sm-10">
+      <!-- Tarjeta de Perfil -->
+      <div class="card shadow-lg perfil-card">
+        <!-- Encabezado con foto de perfil -->
+        <div class="card-header bg-gradient text-center py-4">
+          <img
+            [src]="perfil.fotoPerfil"
+            alt="Foto de perfil de {{ perfil.nombre }}"
+            class="perfil-foto rounded-circle mb-3"
+          />
+          <h2 class="card-title text-white mb-0">{{ perfil.nombre }}</h2>
+        </div>
+
+        <!-- Cuerpo de la tarjeta con datos -->
+        <div class="card-body">
+          <!-- Campo: Nombre Completo -->
+          <div class="perfil-item mb-4">
+            <div class="row align-items-center">
+              <div class="col-auto">
+                <div class="perfil-icon">
+                  <i class="bi bi-person-fill"></i>
+                </div>
+              </div>
+              <div class="col">
+                <label class="perfil-label">Nombre Completo</label>
+                <p class="perfil-valor">{{ perfil.nombre }}</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Campo: Email -->
+          <div class="perfil-item mb-4">
+            <div class="row align-items-center">
+              <div class="col-auto">
+                <div class="perfil-icon">
+                  <i class="bi bi-envelope-fill"></i>
+                </div>
+              </div>
+              <div class="col">
+                <label class="perfil-label">Email</label>
+                <p class="perfil-valor">
+                  <a [href]="'mailto:' + perfil.email">{{ perfil.email }}</a>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Campo: Teléfono -->
+          <div class="perfil-item mb-4">
+            <div class="row align-items-center">
+              <div class="col-auto">
+                <div class="perfil-icon">
+                  <i class="bi bi-telephone-fill"></i>
+                </div>
+              </div>
+              <div class="col">
+                <label class="perfil-label">Teléfono</label>
+                <p class="perfil-valor">
+                  <a [href]="'tel:' + perfil.telefono">{{ perfil.telefono }}</a>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Campo: Dirección -->
+          <div class="perfil-item mb-4">
+            <div class="row align-items-center">
+              <div class="col-auto">
+                <div class="perfil-icon">
+                  <i class="bi bi-geo-alt-fill"></i>
+                </div>
+              </div>
+              <div class="col">
+                <label class="perfil-label">Dirección</label>
+                <p class="perfil-valor">{{ perfil.direccion }}</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Campo: Fecha de Nacimiento -->
+          <div class="perfil-item">
+            <div class="row align-items-center">
+              <div class="col-auto">
+                <div class="perfil-icon">
+                  <i class="bi bi-calendar-event-fill"></i>
+                </div>
+              </div>
+              <div class="col">
+                <label class="perfil-label">Fecha de Nacimiento</label>
+                <p class="perfil-valor">{{ perfil.fechaNacimiento }}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pie de página -->
+        <div class="card-footer bg-light text-center py-3">
+          <small class="text-muted">Información de perfil</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
